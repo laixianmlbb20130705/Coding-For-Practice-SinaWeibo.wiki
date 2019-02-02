@@ -1,0 +1,3 @@
+The host of this product includes Bluetooth and circuit equipment. There is a closed circuit on the mask. When used, the host can fit on the mask through the magnet. After opening the switch, the smart mask can work. Based on micro current technology, when using mask, you can feel the feeling of massage and beat, and adjust the intensity of current through APP according to personal experience. The whole use process is 12 minutes, after the completion of the mobile phone APP and host will automatically remind.
+
+Contact: b20190125@126.com
